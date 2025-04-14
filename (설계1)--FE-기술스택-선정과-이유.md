@@ -2,6 +2,8 @@
 
 프로젝트의 FE 개발에 사용된 주요 기술과 선정 이유를 정리합니다.
 
+[노션 URL 입니다.](https://www.notion.so/coderduck/1-11-shai-1d511339b36c804cb269ff5c5a57bdab)
+
 ---
 
 ## ✅ JavaScript 라이브러리
